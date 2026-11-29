@@ -25,3 +25,5 @@ Thumbs.db
 # Local cleanup execution records
 /manager/cleanup-*.jsonl
 
+/output/
+.codex-build/
